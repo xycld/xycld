@@ -2,7 +2,6 @@
 
 ## 💻 About Me
 
--  I'm a student based in **China**
 -  Enthusiastic about **game development**, **artificial intelligence**, and **web full stack**
 -  Open to communication in **Chinese/English** (or any language with translator help!)
 -  Feel free to connect with me!
@@ -57,11 +56,10 @@
 ---
 
 ## 📊 Statistics
-
 <div align="center">
   
-  <img height="180em" src="https://github-readme-stats-xycld.vercel.app/api?username=xycld&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&ring_color=7aa2f7&text_color=c0caf5&icon_color=7dcfff&title_color=bb9af7"/>
-  <img height="180em" src="https://github-readme-stats-xycld.vercel.app/api/top-langs/?username=xycld&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=10&title_color=bb9af7&text_color=c0caf5"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=xycld"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xycld"/>
 </div>
 
 <br/>
