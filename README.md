@@ -58,8 +58,8 @@
 ## 📊 Statistics
 <div align="center">
   
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=xycld"/>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xycld"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=xycld&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xycld&theme=tokyonight&hide_border=true"/>
 </div>
 
 <br/>
