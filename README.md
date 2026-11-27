@@ -3,6 +3,7 @@
 ## 💻 About Me
 
 -  Enthusiastic about **game development**, **artificial intelligence**, and **web full stack**
+-  Interested in Graphic Design
 -  Open to communication in **Chinese/English** (or any language with translator help!)
 -  Feel free to connect with me!
 
